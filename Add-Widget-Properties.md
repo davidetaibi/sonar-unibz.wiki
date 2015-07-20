@@ -19,3 +19,5 @@ The annotation class is `WidgetProperties`. There you can add a collection of `W
     )
 })
 ~~~
+
+The property `type` describes the possible value that the widget property has. Possible types can be found on [GitHub](https://github.com/SonarSource/sonarqube/blob/b4d6096122c9a76d29f221fe50b71848b2d23605/sonar-plugin-api/src/main/java/org/sonar/api/web/WidgetPropertyType.java)
