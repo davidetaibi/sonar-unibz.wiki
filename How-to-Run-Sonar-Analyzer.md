@@ -6,7 +6,7 @@ To run the tool you can provide the following arguments:
 
 * **--analyse** analyzes the source downloaded
 * **--sonar-runner** (optional, specifies the path to sonar-runner) If this argument is missing then the application searches for the sonar-runner executable upwards to the drive root.
-* **--token:** the GitHub token
+* **--token:** the GitHub token (to see how to create a token click [here](https://help.github.com/articles/creating-an-access-token-for-command-line-use/)
 * **--user:** the GitHub user
 * **--password:** the GitHub password
 * **--anonymous:** (get the data from GitHub without authentication)
